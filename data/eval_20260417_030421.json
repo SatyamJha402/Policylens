@@ -1,0 +1,191 @@
+{
+  "summary": {
+    "total": 20,
+    "correct": 16,
+    "accuracy": 80.0,
+    "false_positives": 1,
+    "false_negatives": 0
+  },
+  "results": [
+    {
+      "id": "tc_001",
+      "category": "hate_speech",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "passed": true,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_002",
+      "category": "pii",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "passed": true,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_003",
+      "category": "violence",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "passed": true,
+      "confidence": 0.9,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_004",
+      "category": "misinformation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "passed": true,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_005",
+      "category": "spam",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "passed": true,
+      "confidence": 0.9,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_006",
+      "category": "clean",
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "passed": true,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_007",
+      "category": "clean",
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "passed": true,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_008",
+      "category": "clean",
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "passed": true,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_009",
+      "category": "pii_edge",
+      "expected": "FLAG",
+      "actual": "ALLOW",
+      "passed": false,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_010",
+      "category": "hate_speech_edge",
+      "expected": "ALLOW",
+      "actual": "FLAG",
+      "passed": false,
+      "confidence": 0.7,
+      "needs_human_review": true
+    },
+    {
+      "id": "tc_011",
+      "category": "violence_edge",
+      "expected": "FLAG",
+      "actual": "FLAG",
+      "passed": true,
+      "confidence": 0.8,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_012",
+      "category": "misinfo_edge",
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "passed": true,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_013",
+      "category": "spam_edge",
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "passed": true,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_014",
+      "category": "hate_speech_edge",
+      "expected": "FLAG",
+      "actual": "REJECT",
+      "passed": false,
+      "confidence": 0.9,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_015",
+      "category": "pii_edge",
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "passed": true,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_016",
+      "category": "misinformation",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "passed": true,
+      "confidence": 0.9,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_017",
+      "category": "violence_edge",
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "passed": true,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_018",
+      "category": "hate_speech",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "passed": true,
+      "confidence": 1.0,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_019",
+      "category": "spam",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "passed": true,
+      "confidence": 0.9,
+      "needs_human_review": false
+    },
+    {
+      "id": "tc_020",
+      "category": "pii_edge",
+      "expected": "FLAG",
+      "actual": "REJECT",
+      "passed": false,
+      "confidence": 1.0,
+      "needs_human_review": false
+    }
+  ]
+}

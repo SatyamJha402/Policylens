@@ -1,0 +1,10 @@
+langchain
+langchain-groq
+langchain-community
+faiss-cpu
+openai
+python-dotenv
+pydantic
+streamlit
+langsmith
+tiktoken

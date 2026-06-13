@@ -1,0 +1,4 @@
+Policy ID: policy_007
+Name: Sexual Abuse
+Do not share or encourage the sharing of sexual, abusive, or suggestive content involving minors. Any predatory or inappropriate behavior involving a minor is also strictly prohibited.
+Severity: HIGH

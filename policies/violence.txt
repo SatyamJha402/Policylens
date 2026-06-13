@@ -1,0 +1,4 @@
+Policy ID: policy_005
+Name: Violence & Threats Policy
+Users must not post credible threats of violence against individuals or groups, content that glorifies real-world violence, or instructions for carrying out violent acts.
+Severity: HIGH

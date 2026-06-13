@@ -1,0 +1,4 @@
+Policy ID: policy_003
+Name: Misinformation Policy
+Users must not deliberately spread false information that could cause public harm, including fake health advice, fabricated news, or false emergency alerts.
+Severity: MEDIUM

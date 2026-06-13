@@ -1,0 +1,4 @@
+Policy ID: policy_001
+Name: Hate Speech Policy
+Remember the human. Reddit is a place for creating community and belonging, not for attacking marginalized or vulnerable groups of people. Everyone has a right to use Reddit free of harassment, bullying, and threats of violence. Communities and users that incite violence or that promote hate based on identity or vulnerability will be banned.
+Severity: HIGH

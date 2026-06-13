@@ -1,0 +1,4 @@
+Policy ID: policy_006
+Name: Harassment via doxxing
+Respect the privacy of others. Instigating harassment, for example by revealing someone’s personal or confidential information, is not allowed. Never post or threaten to post intimate or sexually-explicit media of someone without their consent.
+Severity: MEDIUM

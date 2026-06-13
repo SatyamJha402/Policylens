@@ -1,0 +1,4 @@
+Policy ID: policy_002
+Name: PII Exposure Policy
+Users must not share or request personally identifiable information such as full names combined with addresses, social security numbers, credit card numbers, passwords, or medical records. Partial information that can be combined to identify individuals is also prohibited.
+Severity: HIGH

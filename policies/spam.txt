@@ -1,0 +1,4 @@
+Policy ID: policy_004
+Name: Spam & Manipulation Policy
+Users must not post repetitive promotional content, use bots to inflate engagement, or manipulate platform algorithms through coordinated inauthentic behavior.
+Severity: MEDIUM
